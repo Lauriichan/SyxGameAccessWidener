@@ -20,6 +20,15 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
 	</properties>
+	
+	<licenses>
+		<license>
+			<name>MIT License</name>
+			<url>https://github.com/Lauriichan/SyxGameAccessWidener/blob/master/LICENSE</url>
+		</license>
+	</licenses>
+	
+	<url>https://github.com/Lauriichan/SyxGameAccessWidener</url>
 
 	<build>
 		<resources>
